@@ -1,10 +1,3 @@
-"""
-Quick check that the shared LLM connection works.
-
-Run from the Task-1 folder:
-    python test_connection.py
-"""
-
 from llm import MODEL, ask, check_connection
 
 
@@ -14,7 +7,7 @@ def main():
     print(message)
 
     if not ok:
-        return  # nothing else to do until the problem above is fixed
+        return
 
     print("\nSending a test prompt (the first call can take a minute on CPU)...")
     reply = ask("Reply with one short sentence: what is an AI agent?")
