@@ -1,7 +1,5 @@
 # Agentic AI Lab
 
-Lab work for the Agentic AI course. Each task lives in its own folder.
+My lab work for the Agentic AI course.
 
-| Task | Folder |
-|------|--------|
-| Task 1 | [Task-1](Task-1/) |
+- [Task 1](Task-1/): Three agentic workflows in Python
